@@ -1,0 +1,42 @@
+{
+  "name": "runpool",
+  "version": "1.0.0",
+  "description": "Run async tasks with a bounded concurrency limit — array or streaming input, order-preserving results, abort, retry, and progress. Zero dependencies, fully typed.",
+  "main": "src/index.js",
+  "types": "index.d.ts",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:strict": "node --test --unhandled-rejections=strict",
+    "bench": "node benchmark/pool-vs-race.js",
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "concurrency",
+    "async",
+    "pool",
+    "promise",
+    "throttle",
+    "rate-limit",
+    "stream",
+    "backpressure",
+    "backfill"
+  ],
+  "author": "Ava Yahyapour",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OWNER/runpool.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OWNER/runpool/issues"
+  },
+  "homepage": "https://github.com/OWNER/runpool#readme",
+  "files": [
+    "src",
+    "index.d.ts"
+  ]
+}
